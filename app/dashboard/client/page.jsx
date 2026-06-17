@@ -27,10 +27,10 @@ export default function ClientDashboard() {
   async function fetchData(token) {
     try {
       const [accRes, txRes] = await Promise.all([
-        fetch("http://localhost:5000/api/accounts/my", {
+        fetch("https://banka-api-2eq3.onrender.com/api/accounts/my", {
           headers: { Authorization: `Bearer ${token}` },
         }),
-        fetch("http://localhost:5000/api/transactions/my", {
+        fetch("https://banka-api-2eq3.onrender.com/api/transactions/my", {
           headers: { Authorization: `Bearer ${token}` },
         }),
       ]);

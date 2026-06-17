@@ -34,7 +34,7 @@ export default function CashierDashboard() {
 
   async function fetchAccounts(token) {
     try {
-      const res = await fetch("http://localhost:5000/api/accounts", {
+      const res = await fetch("https://banka-api-2eq3.onrender.com/api/accounts", {
         headers: { Authorization: `Bearer ${token}` },
       });
       const data = await res.json();
@@ -51,7 +51,7 @@ export default function CashierDashboard() {
     const token = localStorage.getItem("token");
 
     try {
-      const res = await fetch("http://localhost:5000/api/accounts", {
+      const res = await fetch("https://banka-api-2eq3.onrender.com/api/accounts", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -80,7 +80,7 @@ export default function CashierDashboard() {
     const token = localStorage.getItem("token");
 
     try {
-      const res = await fetch(`http://localhost:5000/api/transactions/${txType}`, {
+      const res = await fetch(`https://banka-api-2eq3.onrender.com/api/transactions/${txType}`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

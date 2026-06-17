@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <main className="min-h-screen bg-white">
-      {/* navbar */}
+      /* navbar */
       <nav className="flex items-center justify-between px-8 py-4 border-b border-gray-100">
         <h1 className="text-2xl font-bold" style={{color: '#494D5F'}}>BANKA</h1>
         <div className="flex gap-4">

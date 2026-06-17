@@ -27,10 +27,10 @@ export default function ManagerDashboard() {
   async function fetchData(token) {
     try {
       const [usersRes, accountsRes] = await Promise.all([
-        fetch("http://localhost:5000/api/manager/users", {
+        fetch("https://banka-api-2eq3.onrender.com/api/manager/users", {
           headers: { Authorization: `Bearer ${token}` },
         }),
-        fetch("http://localhost:5000/api/manager/accounts", {
+        fetch("https://banka-api-2eq3.onrender.com/api/manager/accounts", {
           headers: { Authorization: `Bearer ${token}` },
         }),
       ]);
