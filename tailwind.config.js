@@ -9,7 +9,7 @@ module.exports = {
     extend: {
       colors: {
         teal: {
-          primary: '#069494',
+          primary: '#494D5F',
         }
       }
     },
