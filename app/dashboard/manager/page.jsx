@@ -66,7 +66,7 @@ export default function ManagerDashboard() {
 
       {/* Top bar */}
       <div className="flex items-center justify-between px-8 py-4 bg-[#1a1d27] border-b border-gray-800">
-        <h1 className="text-xl font-bold text-[#069494]">BANKA</h1>
+        <h1 className="text-xl font-bold text-[#494D5F]">BANKA</h1>
         <div className="flex items-center gap-4">
           <span className="text-gray-400 text-sm">Manager — {user?.firstName}</span>
           <button
@@ -114,7 +114,7 @@ export default function ManagerDashboard() {
                     <td className="px-5 py-3 text-white">{u.firstName} {u.lastName}</td>
                     <td className="px-5 py-3 text-gray-400">{u.email}</td>
                     <td className="px-5 py-3">
-                      <span className="text-xs px-2 py-0.5 rounded-full bg-[#069494]/10 text-[#069494]">
+                      <span className="text-xs px-2 py-0.5 rounded-full bg-[#494D5F]/10 text-[#494D5F]">
                         {u.role}
                       </span>
                     </td>

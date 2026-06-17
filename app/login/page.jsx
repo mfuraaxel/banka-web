@@ -54,7 +54,7 @@ export default function LoginPage() {
       <div className="w-full max-w-md bg-[#1a1d27] rounded-2xl p-8 shadow-lg">
 
         <div className="mb-8 text-center">
-          <h1 className="text-3xl font-bold text-[#069494] tracking-tight">BANKA</h1>
+          <h1 className="text-3xl font-bold text-[#494D5F] tracking-tight">BANKA</h1>
           <p className="text-gray-400 text-sm mt-1">Sign in to your account</p>
         </div>
 
@@ -71,7 +71,7 @@ export default function LoginPage() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@example.com"
-            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#069494] transition-colors"
+            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#494D5F] transition-colors"
           />
         </div>
 
@@ -82,21 +82,21 @@ export default function LoginPage() {
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             placeholder="••••••••"
-            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#069494] transition-colors"
+            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#494D5F] transition-colors"
           />
         </div>
 
         <button
           onClick={handleLogin}
           disabled={loading}
-          className="w-full bg-[#069494] hover:bg-[#057a7a] text-white font-semibold py-3 rounded-lg transition-colors disabled:opacity-50"
+          className="w-full bg-[#494D5F] hover:bg-[#3a3d4e] text-white font-semibold py-3 rounded-lg transition-colors disabled:opacity-50"
         >
           {loading ? "Signing in..." : "Sign in"}
         </button>
 
         <p className="text-center text-gray-500 text-sm mt-6">
           Don&apos;t have an account?{" "}
-          <Link href="/signup" className="text-[#069494] hover:underline">
+          <Link href="/signup" className="text-[#494D5F] hover:underline">
             Create one
           </Link>
         </p>

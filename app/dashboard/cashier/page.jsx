@@ -122,7 +122,7 @@ export default function CashierDashboard() {
     <div className="min-h-screen bg-[#0f1117] text-white">
 
       <div className="flex items-center justify-between px-8 py-4 bg-[#1a1d27] border-b border-gray-800">
-        <h1 className="text-xl font-bold text-[#069494]">BANKA</h1>
+        <h1 className="text-xl font-bold text-[#494D5F]">BANKA</h1>
         <div className="flex items-center gap-4">
           <span className="text-gray-400 text-sm">Cashier — {user?.firstName}</span>
           <button onClick={handleLogout} className="text-sm text-red-400 hover:text-red-300 transition-colors">
@@ -152,14 +152,14 @@ export default function CashierDashboard() {
             value={newAccountEmail}
             onChange={(e) => setNewAccountEmail(e.target.value)}
             placeholder="client@example.com"
-            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#069494] transition-colors"
+            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#494D5F] transition-colors"
           />
 
           <label className="block text-gray-400 text-sm mb-1">Account Type</label>
           <select
             value={newAccountType}
             onChange={(e) => setNewAccountType(e.target.value)}
-            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#069494] transition-colors"
+            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#494D5F] transition-colors"
           >
             <option value="savings">Savings</option>
             <option value="current">Current</option>
@@ -167,7 +167,7 @@ export default function CashierDashboard() {
 
           <button
             onClick={handleCreateAccount}
-            className="w-full bg-[#069494] hover:bg-[#057a7a] text-white font-semibold py-3 rounded-lg transition-colors"
+            className="w-full bg-[#494D5F] hover:bg-[#3a3d4e] text-white font-semibold py-3 rounded-lg transition-colors"
           >
             Create Account
           </button>
@@ -192,7 +192,7 @@ export default function CashierDashboard() {
             value={selectedAccount}
             onChange={(e) => setSelectedAccount(e.target.value)}
             placeholder="e.g. 1000000001"
-            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#069494] transition-colors"
+            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#494D5F] transition-colors"
           />
 
           <label className="block text-gray-400 text-sm mb-1">Amount (RWF)</label>
@@ -201,14 +201,14 @@ export default function CashierDashboard() {
             value={amount}
             onChange={(e) => setAmount(e.target.value)}
             placeholder="50000"
-            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#069494] transition-colors"
+            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#494D5F] transition-colors"
           />
 
           <label className="block text-gray-400 text-sm mb-1">Type</label>
           <select
             value={txType}
             onChange={(e) => setTxType(e.target.value)}
-            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#069494] transition-colors"
+            className="w-full bg-[#0f1117] border border-gray-700 text-white rounded-lg px-4 py-3 text-sm mb-4 focus:outline-none focus:border-[#494D5F] transition-colors"
           >
             <option value="deposit">Deposit</option>
             <option value="withdraw">Withdraw</option>
@@ -216,7 +216,7 @@ export default function CashierDashboard() {
 
           <button
             onClick={handleTransaction}
-            className="w-full bg-[#069494] hover:bg-[#057a7a] text-white font-semibold py-3 rounded-lg transition-colors"
+            className="w-full bg-[#494D5F] hover:bg-[#3a3d4e] text-white font-semibold py-3 rounded-lg transition-colors"
           >
             Submit
           </button>

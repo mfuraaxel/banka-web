@@ -66,7 +66,7 @@ export default function ClientDashboard() {
 
       {/* Top bar */}
       <div className="flex items-center justify-between px-8 py-4 bg-[#1a1d27] border-b border-gray-800">
-        <h1 className="text-xl font-bold text-[#069494]">BANKA</h1>
+        <h1 className="text-xl font-bold text-[#494D5F]">BANKA</h1>
         <div className="flex items-center gap-4">
           <span className="text-gray-400 text-sm">
             {user?.firstName} {user?.lastName}
